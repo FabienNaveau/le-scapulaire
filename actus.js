@@ -1,6 +1,34 @@
 // Fichier réécrit automatiquement par outils/actus.mjs.
 window.ACTUS = [
   {
+    "date": "2026-12-24",
+    "titre": "Le déplacement à Mérignac avancé au samedi 23 janvier à 19h",
+    "theme": "Équipe",
+    "source": "WebGirondins",
+    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-changement-de-date-et-d-horaire-pour-le-choc-au-sommet-face-a-merignac-135627"
+  },
+  {
+    "date": "2026-12-24",
+    "titre": "TV7 : l'audience des matchs des Girondins a triplé en un an",
+    "theme": "Club",
+    "source": "Sud Ouest",
+    "lien": "https://www.sudouest.fr/sport/football/girondins-de-bordeaux/comment-bordeaux-redecouvre-les-girondins-des-audiences-records-sur-tv7-on-est-dans-un-feuilleton-avec-beaucoup-de-happy-ends-32008880.php"
+  },
+  {
+    "date": "2026-12-23",
+    "titre": "Shamal meilleur buteur à la trêve avec 8 buts, devant Droehnlé (5)",
+    "theme": "Équipe",
+    "source": "WebGirondins",
+    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-qui-sont-les-meilleurs-buteurs-bordelais-apres-la-premiere-partie-de-saison-135618"
+  },
+  {
+    "date": "2026-12-23",
+    "titre": "U19 : Momo Bacha remercie club et supporters, reprise le 9 janvier en coupe",
+    "theme": "Jeunes",
+    "source": "WebGirondins",
+    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-je-suis-profondement-fier-de-faire-partie-de-cette-famille-lance-l-entraineur-des-u19-135626"
+  },
+  {
     "date": "2026-12-20",
     "titre": "Trois buts pour le retour à Chaban-Delmas, rachat bouclé : la semaine des Girondins",
     "theme": "Équipe",
