@@ -8,6 +8,7 @@ const FLUX = [
 ];
 const FICHIER = new URL("../actus.js", import.meta.url);
 const MAXIMUM = 30;
+const AGE_MAXI = 30; // jours : au-delà, un article de flux est ignoré
 
 const ENTITES = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", eacute: "é", egrave: "è", ecirc: "ê", agrave: "à", ccedil: "ç", rsquo: "’", laquo: "«", raquo: "»", hellip: "…" };
 const caractere = (n) => (n > 0 && n <= 0x10ffff ? String.fromCodePoint(n) : "");
@@ -55,7 +56,10 @@ async function lancer() {
       const lues = lireFlux(await r.text(), source);
       if (!lues.length) throw new Error("aucun article lisible");
       console.log(`${url} : ${lues.length} articles, le plus récent du ${lues.map((a) => a.date).sort().pop()}`);
-      nouvelles.push(...lues);
+      const limite = new Date(Date.now() - AGE_MAXI * 86400000).toISOString().slice(0, 10);
+      const recentes = lues.filter((a) => a.date >= limite);
+      if (!recentes.length) throw new Error("flux à l'arrêt, rien depuis " + AGE_MAXI + " jours");
+      nouvelles.push(...recentes);
       reussis++;
     } catch (err) {
       console.log(`::warning::${url} : ${err.message}`);
