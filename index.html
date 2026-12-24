@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Le Scapulaire</title>
+<meta name="claude:search" content="Appli de supporters des Girondins de Bordeaux : prochain match, classement, calendrier, effectif, actus et pronostics à points entre amis, sans argent. On y choisit un score avant chaque match et on suit le classement de sa ligue. Style marine et blanc avec un grand chevron. Proche d'un jeu de pronos entre potes.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#001B4D">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23001B4D'/%3E%3Cpath d='M0 5 16 19 32 5v7L16 26 0 12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main id="vue"></main>
+
+<nav id="menu" aria-label="Navigation">
+  <a href="#accueil" data-menu="accueil"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9h-6v-6h-4v6H4z"/></svg>Accueil</a>
+  <a href="#classement" data-menu="saison"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 20V5h6v15M3 20v-9h6M15 14h6v6M2 20h20"/></svg>Saison</a>
+  <a href="#pronos" data-menu="pronos"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m12 8 4 3-1.5 4.500h-5L8 11zM12 3v5M16 11l4.500-2M14.500 15.500l3 3.500M9.500 15.500l-3 3.500M8 11 3.500 9"/></svg>Pronos</a>
+  <a href="#actus" data-menu="actus"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM8 9h8M8 12h8M8 15h5"/></svg>Actus</a>
+</nav>
+
+<script src="donnees.js"></script>
+<script src="actus.js"></script>
+<script src="stockage.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
