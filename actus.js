@@ -2,6 +2,27 @@
 window.ACTUS = [
   {
     "date": "2026-12-24",
+    "titre": "Vaslin salue le match le plus abouti et la surprise Isola-Jousselin",
+    "theme": "Équipe",
+    "source": "WebGirondins",
+    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-le-match-le-plus-abouti-samuel-vaslin-designe-les-deux-joueurs-qui-l-ont-surpris-135635"
+  },
+  {
+    "date": "2026-12-24",
+    "titre": "Après son doublé, Shamal rend hommage à la passion des supporters",
+    "theme": "Équipe",
+    "source": "WebGirondins",
+    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-steve-shamal-on-a-surtout-vu-ce-qui-n-a-jamais-disparu-la-passion-135630"
+  },
+  {
+    "date": "2026-12-24",
+    "titre": "Maillot de Trémoulinas à plus de 2 000 € aux enchères caritatives",
+    "theme": "Club",
+    "source": "WebGirondins",
+    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-les-encheres-s-envolent-le-maillot-de-benoit-tremoulinas-depasse-les-2-000-euros-135628"
+  },
+  {
+    "date": "2026-12-24",
     "titre": "Le déplacement à Mérignac avancé au samedi 23 janvier à 19h",
     "theme": "Équipe",
     "source": "WebGirondins",
