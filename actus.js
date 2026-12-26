@@ -1,6 +1,41 @@
 // Fichier réécrit automatiquement par outils/actus.mjs.
 window.ACTUS = [
   {
+    "date": "2026-12-26",
+    "titre": "Ounas espère une remontée rapide des Girondins",
+    "theme": "Équipe",
+    "source": "WebGirondins",
+    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-adam-ounas-raconte-son-incomprehension-face-a-la-situation-du-club-135647"
+  },
+  {
+    "date": "2026-12-26",
+    "titre": "Trémoulinas : dix ans peut-être avant de revoir la Ligue 1",
+    "theme": "Équipe",
+    "source": "WebGirondins",
+    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-benoit-tremoulinas-se-projette-sur-le-retour-du-club-en-ligue-1-135646"
+  },
+  {
+    "date": "2026-12-26",
+    "titre": "Bahassa meilleur passeur bordelais de 2026 avec 7 passes décisives",
+    "theme": "Équipe",
+    "source": "WebGirondins",
+    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-decouvrez-qui-est-le-meilleur-passeur-du-club-en-2026-135645"
+  },
+  {
+    "date": "2026-12-26",
+    "titre": "Sébastien Lesavre, arbitre à Lescure, garde un souvenir « hors du temps »",
+    "theme": "Équipe",
+    "source": "WebGirondins",
+    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-l-arbitre-du-match-a-lescure-raconte-son-experience-avec-emotion-135644"
+  },
+  {
+    "date": "2026-12-26",
+    "titre": "Mérignac le 16 janvier : Mascaret complète, la tribune Est basse ouvre",
+    "theme": "Club",
+    "source": "WebGirondins",
+    "lien": "https://www.webgirondins.com/actualite-girondins-bordeaux-sa-merignacais-les-girondins-ouvrent-une-nouvelle-tribune-face-a-l-affluence-attendue-135643"
+  },
+  {
     "date": "2026-12-24",
     "titre": "Vaslin salue le match le plus abouti et la surprise Isola-Jousselin",
     "theme": "Équipe",
