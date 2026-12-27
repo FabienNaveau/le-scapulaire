@@ -1,6 +1,20 @@
 // Fichier réécrit automatiquement par outils/actus.mjs.
 window.ACTUS = [
   {
+    "date": "2026-12-27",
+    "titre": "Rétro 2026 : de la course à la Ligue 3 au Régional 1",
+    "theme": "Club",
+    "source": "Ouest-France",
+    "lien": "https://footamateur.ouest-france.fr/retro-2026-1-les-girondins-de-bordeaux-le-fil-rouge-de-l-annee/"
+  },
+  {
+    "date": "2026-12-27",
+    "titre": "Procès de Gérard Lopez au Luxembourg : tout reprendra en mars 2027",
+    "theme": "Club",
+    "source": "WebGirondins",
+    "lien": "https://www.webgirondins.com/actualite-girondins-anciens-girondins-nouveau-rebondissement-dans-le-proces-de-gerard-lopez-au-luxembourg-135652"
+  },
+  {
     "date": "2026-12-26",
     "titre": "Ounas espère une remontée rapide des Girondins",
     "theme": "Équipe",
@@ -34,6 +48,13 @@ window.ACTUS = [
     "theme": "Club",
     "source": "WebGirondins",
     "lien": "https://www.webgirondins.com/actualite-girondins-bordeaux-sa-merignacais-les-girondins-ouvrent-une-nouvelle-tribune-face-a-l-affluence-attendue-135643"
+  },
+  {
+    "date": "2026-12-26",
+    "titre": "Shamal et Openda, meilleurs buteurs bordelais de 2026 avec 9 buts chacun",
+    "theme": "Équipe",
+    "source": "WebGirondins",
+    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-quel-buteur-bordelais-a-marque-le-plus-de-buts-en-2026-135638"
   },
   {
     "date": "2026-12-24",

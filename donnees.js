@@ -14,7 +14,7 @@ window.DONNEES = {
 
   classement: {
     source: "FCGB.net",
-    date: "2026-12-24",
+    date: "2026-12-27",
     equipes: [
       { nom: "SA Mérignac", j: 12, diff: 20, pts: 33 },
       { nom: "Girondins de Bordeaux", j: 9, diff: 20, pts: 25, nous: true },
@@ -37,14 +37,14 @@ window.DONNEES = {
     { id: "m-1219", date: "2026-12-19", adversaire: "Croisés de Bayonne", domicile: true, stade: "Stade Chaban-Delmas", score: [3, 0] },
     { id: "m-0109", date: "2027-01-09T18:00:00+01:00", adversaire: "Sud Corrèze", domicile: true, stade: "Stade Atlantique" },
     { id: "m-0116", date: "2027-01-16T18:00:00+01:00", adversaire: "SA Mérignac", domicile: true, stade: "Stade Atlantique", cotes: { victoire: 45, nul: 55, defaite: 75 } },
-    { id: "m-0124", date: "2027-01-24T15:00:00+01:00", adversaire: "SA Mérignac", domicile: false, cotes: { victoire: 60, nul: 55, defaite: 60 } },
+    { id: "m-0124", date: "2027-01-23T19:00:00+01:00", adversaire: "SA Mérignac", domicile: false, cotes: { victoire: 60, nul: 55, defaite: 60 } },
     { id: "m-0130", date: "2027-01-30T19:00:00+01:00", adversaire: "Stade Montois", domicile: false },
     { id: "m-0206", date: "2027-02-06T19:00:00+01:00", adversaire: "Sud Corrèze", domicile: false },
     { id: "m-0213", date: "2027-02-13T19:00:00+01:00", adversaire: "US Bouscat", domicile: true, stade: "Stade Atlantique" },
     { id: "m-0228", date: "2027-02-28T15:00:00+01:00", adversaire: "Mazères Uzos Rontignon", domicile: false },
-    { id: "m-0306", date: "2027-03-06T15:00:00+01:00", adversaire: "Aviron Bayonnais 2", domicile: true },
+    { id: "m-0306", date: "2027-03-06T19:00:00+01:00", adversaire: "Aviron Bayonnais 2", domicile: true },
     { id: "m-0313", date: "2027-03-13T19:00:00+01:00", adversaire: "US Bouscat", domicile: false },
-    { id: "m-0320", date: "2027-03-20T18:00:00+01:00", adversaire: "Boé Bon-Encontre", domicile: true, stade: "Stade Atlantique" },
+    { id: "m-0320", date: "2027-03-20T19:00:00+01:00", adversaire: "Boé Bon-Encontre", domicile: true, stade: "Stade Atlantique" },
     { id: "m-0403", date: "2027-04-03T19:00:00+02:00", adversaire: "JS Villenave", domicile: true },
     { id: "m-0410", date: "2027-04-10T19:00:00+02:00", adversaire: "ES Boulazac", domicile: false },
     { id: "m-0424", date: "2027-04-24T19:00:00+02:00", adversaire: "Mazères Uzos Rontignon", domicile: true },
