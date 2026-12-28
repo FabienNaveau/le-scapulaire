@@ -1,6 +1,34 @@
 // Fichier réécrit automatiquement par outils/actus.mjs.
 window.ACTUS = [
   {
+    "date": "2026-12-28",
+    "titre": "Achat du Stade Atlantique : le plaidoyer du chroniqueur Jonathan D'Agostino",
+    "theme": "Club",
+    "source": "WebGirondins",
+    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-il-faut-que-les-girondins-achetent-ce-stade-jonathan-d-agostino-voit-grand-pour-bordeaux-135663"
+  },
+  {
+    "date": "2026-12-28",
+    "titre": "Rio Mavuba rejoint le staff professionnel de Lille pour cinq mois",
+    "theme": "Club",
+    "source": "WebGirondins",
+    "lien": "https://www.webgirondins.com/actualite-girondins-anciens-girondins-rio-mavuba-integre-le-staff-d-un-club-de-ligue-1-135658"
+  },
+  {
+    "date": "2026-12-28",
+    "titre": "Shamal élu meilleur Bordelais contre les Croisés de Bayonne par les lecteurs",
+    "theme": "Équipe",
+    "source": "WebGirondins",
+    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-steve-shamal-meilleur-bordelais-face-aux-croises-de-bayonne-135657"
+  },
+  {
+    "date": "2026-12-28",
+    "titre": "Retour sur l'été 2026 : exclusion par la DNCG et retrait de Sparta Capital",
+    "theme": "Club",
+    "source": "WebGirondins",
+    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-comment-bordeaux-a-bascule-dans-un-ete-en-enfer-1-5-135655"
+  },
+  {
     "date": "2026-12-27",
     "titre": "Rétro 2026 : de la course à la Ligue 3 au Régional 1",
     "theme": "Club",
