@@ -1,6 +1,34 @@
 // Fichier réécrit automatiquement par outils/actus.mjs.
 window.ACTUS = [
   {
+    "date": "2026-12-29",
+    "titre": "El Hajjam, décidé à arrêter, était resté l'été dernier pour soutenir le club",
+    "theme": "Équipe",
+    "source": "WebGirondins",
+    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-oualid-el-hajjam-revele-pourquoi-il-est-reste-malgre-sa-decision-de-prendre-sa-retraite-135672"
+  },
+  {
+    "date": "2026-12-29",
+    "titre": "Carrasso nommé directeur général de l'OGC Nice Féminin",
+    "theme": "Club",
+    "source": "WebGirondins",
+    "lien": "https://www.webgirondins.com/actualite-girondins-ancien-girondins-cedric-carrasso-rebondit-dans-un-nouveau-role-a-l-ogc-nice-135669"
+  },
+  {
+    "date": "2026-12-29",
+    "titre": "Farnolle, coach des gardiens, candidat au poste de sélectionneur U17 du Bénin",
+    "theme": "Club",
+    "source": "WebGirondins",
+    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-fabien-farnolle-candidat-pour-prendre-les-commandes-d-une-selection-nationale-135667"
+  },
+  {
+    "date": "2026-12-28",
+    "titre": "Enchères de Lescure : 20 090 € récoltés pour Coeur Girondins avec 16 maillots",
+    "theme": "Club",
+    "source": "WebGirondins",
+    "lien": "https://www.webgirondins.com/actualite-autour-des-girondins-girondins-le-maillot-de-benoit-tremoulinas-vendu-3-090-euros-decouvrez-le-resultat-des-encheres-135654"
+  },
+  {
     "date": "2026-12-28",
     "titre": "Achat du Stade Atlantique : le plaidoyer du chroniqueur Jonathan D'Agostino",
     "theme": "Club",
