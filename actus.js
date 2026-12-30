@@ -1,6 +1,41 @@
 // Fichier réécrit automatiquement par outils/actus.mjs.
 window.ACTUS = [
   {
+    "date": "2026-12-30",
+    "titre": "Trois jeunes Bordelais dans le onze régional U17-U19 de la mi-saison",
+    "theme": "Jeunes",
+    "source": "WebGirondins",
+    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-trois-jeunes-bordelais-recompenses-dans-le-onze-de-mi-saison-135682"
+  },
+  {
+    "date": "2026-12-30",
+    "titre": "Été 2026, suite : recours rejetés en août et bascule en Régional",
+    "theme": "Club",
+    "source": "WebGirondins",
+    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-des-recours-et-des-larmes-le-terrible-mois-d-aout-de-bordeaux-3-5-135677"
+  },
+  {
+    "date": "2026-12-30",
+    "titre": "Mérignac le 16 janvier : Virage Sud et Corner Sud affichent complet",
+    "theme": "Club",
+    "source": "WebGirondins",
+    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-deux-nouvelles-tribunes-affichent-complet-avant-le-choc-contre-merignac-135678"
+  },
+  {
+    "date": "2026-12-30",
+    "titre": "Mérignac : le coach Clément Tapy tire un bilan très positif avant le double choc",
+    "theme": "Équipe",
+    "source": "WebGirondins",
+    "lien": "https://www.webgirondins.com/actualite-girondins-r1-le-leader-merignacais-fait-le-point-avant-les-deux-confrontations-decisives-face-aux-girondins-135675"
+  },
+  {
+    "date": "2026-12-30",
+    "titre": "Le gardien de Bayonne désolé d'avoir privé Trémoulinas d'un but à Lescure",
+    "theme": "Équipe",
+    "source": "WebGirondins",
+    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-le-gardien-des-croises-de-bayonne-s-est-excuse-aupres-de-benoit-tremoulinas-135674"
+  },
+  {
     "date": "2026-12-29",
     "titre": "El Hajjam, décidé à arrêter, était resté l'été dernier pour soutenir le club",
     "theme": "Équipe",
@@ -174,35 +209,5 @@ window.ACTUS = [
     "theme": "Féminines",
     "source": "WebGirondins",
     "lien": "https://www.webgirondins.com/actualite-girondins-girondins-lourde-defaite-des-bordelaises-a-rodez-avant-la-treve-hivernale-135593"
-  },
-  {
-    "date": "2026-12-17",
-    "titre": "Alain Giresse mis à l'honneur par ADN Girondins",
-    "theme": "Club",
-    "source": "ici",
-    "lien": "https://www.ici.fr/personnes/fc-girondins-de-bordeaux"
-  },
-  {
-    "date": "2026-12-14",
-    "titre": "Park Bench, nouveau propriétaire des Girondins",
-    "theme": "Club",
-    "source": "L'Essentiel",
-    "lien": "https://www.lessentiel.fr/bordeaux/entreprises/2026-12-14/les-girondins-de-bordeaux-changent-de-mains-34166"
-  },
-  {
-    "date": "2026-12-13",
-    "titre": "Victoire 2-0 à Saint-Paul-lès-Dax, Bordeaux passe 2e",
-    "theme": "Équipe",
-    "source": "433foot",
-    "lien": "https://www.433foot.fr/enorme-engouement-autour-des-girondins-de-bordeaux-quand-auront-lieu-leurs-3-matchs-en-retard/",
-    "quand": "décembre"
-  },
-  {
-    "date": "2026-12-07",
-    "titre": "Le match contre Montpellier reporté au 10 janvier",
-    "theme": "Féminines",
-    "source": "WebGirondins",
-    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-la-nouvelle-date-du-match-reporte-face-a-montpellier-est-connue-135435",
-    "quand": "décembre"
   }
 ];
