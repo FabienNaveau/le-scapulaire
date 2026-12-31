@@ -1,6 +1,41 @@
 // Fichier réécrit automatiquement par outils/actus.mjs.
 window.ACTUS = [
   {
+    "date": "2026-12-31",
+    "titre": "Talk WebGirondins : Bahassa salué pour sa régularité et sa fidélité",
+    "theme": "Équipe",
+    "source": "WebGirondins",
+    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-il-restera-emblematique-soufiane-bahassa-fait-l-unanimite-135691"
+  },
+  {
+    "date": "2026-12-31",
+    "titre": "Staff : le journaliste L. Crocis salue le travail, moins les choix tactiques",
+    "theme": "Équipe",
+    "source": "WebGirondins",
+    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-entre-satisfaction-et-regrets-laurent-crocis-dresse-le-bilan-du-staff-technique-135690"
+  },
+  {
+    "date": "2026-12-31",
+    "titre": "Sud Corrèze le 9 janvier : une victoire ramènerait Bordeaux à 5 points du leader",
+    "theme": "Équipe",
+    "source": "WebGirondins",
+    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-laurent-crocis-alerte-bordeaux-sur-le-piege-qui-l-attend-face-a-sud-correze-135688"
+  },
+  {
+    "date": "2026-12-31",
+    "titre": "Mérignac le 16 janvier : environ 580 places restantes, record de 30 310 en vue",
+    "theme": "Club",
+    "source": "WebGirondins",
+    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-le-record-d-affluence-de-lescure-battu-pour-la-reception-de-merignac-135686"
+  },
+  {
+    "date": "2026-12-31",
+    "titre": "Été 2026, suite : investisseurs en retrait et négociations pour la vente",
+    "theme": "Club",
+    "source": "WebGirondins",
+    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-investisseurs-sur-le-depart-joueurs-a-bout-bordeaux-au-bord-du-precipice-4-5-135680"
+  },
+  {
     "date": "2026-12-30",
     "titre": "Trois jeunes Bordelais dans le onze régional U17-U19 de la mi-saison",
     "theme": "Jeunes",
@@ -174,40 +209,5 @@ window.ACTUS = [
     "theme": "Équipe",
     "source": "WebGirondins",
     "lien": "https://www.webgirondins.com/actualite-girondins-girondins-changement-de-date-et-d-horaire-pour-le-choc-au-sommet-face-a-merignac-135627"
-  },
-  {
-    "date": "2026-12-24",
-    "titre": "TV7 : l'audience des matchs des Girondins a triplé en un an",
-    "theme": "Club",
-    "source": "Sud Ouest",
-    "lien": "https://www.sudouest.fr/sport/football/girondins-de-bordeaux/comment-bordeaux-redecouvre-les-girondins-des-audiences-records-sur-tv7-on-est-dans-un-feuilleton-avec-beaucoup-de-happy-ends-32008880.php"
-  },
-  {
-    "date": "2026-12-23",
-    "titre": "Shamal meilleur buteur à la trêve avec 8 buts, devant Droehnlé (5)",
-    "theme": "Équipe",
-    "source": "WebGirondins",
-    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-qui-sont-les-meilleurs-buteurs-bordelais-apres-la-premiere-partie-de-saison-135618"
-  },
-  {
-    "date": "2026-12-23",
-    "titre": "U19 : Momo Bacha remercie club et supporters, reprise le 9 janvier en coupe",
-    "theme": "Jeunes",
-    "source": "WebGirondins",
-    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-je-suis-profondement-fier-de-faire-partie-de-cette-famille-lance-l-entraineur-des-u19-135626"
-  },
-  {
-    "date": "2026-12-20",
-    "titre": "Trois buts pour le retour à Chaban-Delmas, rachat bouclé : la semaine des Girondins",
-    "theme": "Équipe",
-    "source": "FCGB.net",
-    "lien": "https://www.fcgb.net/2026/12/news-7-jours-aux-girondins-13-20-decembre-2026-lescure-en-fete-et-rachat-boucle.html"
-  },
-  {
-    "date": "2026-12-20",
-    "titre": "Lourde défaite 6-1 à Rodez avant la trêve",
-    "theme": "Féminines",
-    "source": "WebGirondins",
-    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-lourde-defaite-des-bordelaises-a-rodez-avant-la-treve-hivernale-135593"
   }
 ];
