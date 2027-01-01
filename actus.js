@@ -1,6 +1,34 @@
 // Fichier réécrit automatiquement par outils/actus.mjs.
 window.ACTUS = [
   {
+    "date": "2027-01-01",
+    "titre": "Ému aux larmes, François Grenet retrouve le tunnel de Lescure en vidéo",
+    "theme": "Club",
+    "source": "WebGirondins",
+    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-dans-le-tunnel-de-lescure-francois-grenet-rattrape-par-l-emotion-135681"
+  },
+  {
+    "date": "2027-01-01",
+    "titre": "Reprise samedi 2 janvier : trois séances en deux jours pour les Bordelais",
+    "theme": "Équipe",
+    "source": "WebGirondins",
+    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-les-vacances-sont-terminees-bordeaux-attaque-un-mois-de-janvier-capital-135694"
+  },
+  {
+    "date": "2027-01-01",
+    "titre": "Été 2026, fin : rachat par Park Bench et dette de 14,5 M€ étalée jusqu'en 2038",
+    "theme": "Club",
+    "source": "WebGirondins",
+    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-de-l-enfer-a-lescure-comment-bordeaux-a-retrouve-le-droit-de-rever-5-5-135687"
+  },
+  {
+    "date": "2026-12-31",
+    "titre": "Mercato : le chroniqueur J. D'Agostino préfère renforcer la réserve en R2",
+    "theme": "Équipe",
+    "source": "WebGirondins",
+    "lien": "https://www.webgirondins.com/actualite-girondins-mercato-girondins-il-faudrait-peut-etre-plutot-renforcer-la-r2-jonathan-d-agostino-fixe-la-priorite-135689"
+  },
+  {
     "date": "2026-12-31",
     "titre": "Talk WebGirondins : Bahassa salué pour sa régularité et sa fidélité",
     "theme": "Équipe",
@@ -181,33 +209,5 @@ window.ACTUS = [
     "theme": "Équipe",
     "source": "WebGirondins",
     "lien": "https://www.webgirondins.com/actualite-girondins-girondins-quel-buteur-bordelais-a-marque-le-plus-de-buts-en-2026-135638"
-  },
-  {
-    "date": "2026-12-24",
-    "titre": "Vaslin salue le match le plus abouti et la surprise Isola-Jousselin",
-    "theme": "Équipe",
-    "source": "WebGirondins",
-    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-le-match-le-plus-abouti-samuel-vaslin-designe-les-deux-joueurs-qui-l-ont-surpris-135635"
-  },
-  {
-    "date": "2026-12-24",
-    "titre": "Après son doublé, Shamal rend hommage à la passion des supporters",
-    "theme": "Équipe",
-    "source": "WebGirondins",
-    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-steve-shamal-on-a-surtout-vu-ce-qui-n-a-jamais-disparu-la-passion-135630"
-  },
-  {
-    "date": "2026-12-24",
-    "titre": "Maillot de Trémoulinas à plus de 2 000 € aux enchères caritatives",
-    "theme": "Club",
-    "source": "WebGirondins",
-    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-les-encheres-s-envolent-le-maillot-de-benoit-tremoulinas-depasse-les-2-000-euros-135628"
-  },
-  {
-    "date": "2026-12-24",
-    "titre": "Le déplacement à Mérignac avancé au samedi 23 janvier à 19h",
-    "theme": "Équipe",
-    "source": "WebGirondins",
-    "lien": "https://www.webgirondins.com/actualite-girondins-girondins-changement-de-date-et-d-horaire-pour-le-choc-au-sommet-face-a-merignac-135627"
   }
 ];
